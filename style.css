@@ -1,0 +1,200 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #e0e0e0;
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+
+.pokemon-card {
+    position: relative;
+    width: 360px;
+    height: 500px;
+    background-color: #63b3e4;     
+    border: 14px solid #b4b8b9;    
+    border-radius: 20px;           
+    box-shadow: 6px 6px 20px rgba(0, 0, 0, 0.4);
+}
+
+
+.card-header {
+    position: absolute;
+    top: 8px;
+    left: 12px;
+    right: 12px;
+    height: 35px;
+}
+
+.pokemon-stage {
+    font-size: 10px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #444;
+    display: block;
+}
+
+.pokemon-name {
+    font-size: 24px;
+    font-weight: bold;
+    color: #0d233a;
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+}
+
+.pokemon-hp {
+    font-size: 20px;
+    font-weight: bold;
+    color: #0d233a;
+    position: absolute;
+    right: 0;
+    bottom: -2px;
+}
+
+
+.picture-frame {
+    position: absolute;
+    top: 45px;
+    left: 14px;
+    width: 304px;
+    height: 175px;
+    background: linear-gradient(to bottom, #dbf3fa, #a2d7f7);
+    border: 4px solid #99a3a4;
+    overflow: hidden;
+}
+
+.picture-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+
+.details-bar {
+    position: absolute;
+    top: 222px;
+    left: 14px;
+    width: 304px;
+    background-color: #cbd5db;
+    border-top: 1px solid #777;
+    border-bottom: 1px solid #777;
+    font-size: 10px;
+    font-style: italic;
+    text-align: center;
+    padding: 2px 0;
+    color: #333;
+}
+
+
+.ability-box {
+    position: absolute;
+    top: 250px;
+    left: 16px;
+    right: 16px;
+    height: 70px;
+}
+
+.ability-badge {
+    background-color: #e62222;
+    color: white;
+    font-weight: bold;
+    font-size: 11px;
+    padding: 1px 8px;
+    border-radius: 10px;
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+
+.ability-name {
+    font-size: 16px;
+    font-weight: bold;
+    color: #e62222;
+    position: absolute;
+    left: 65px;
+    top: -2px;
+}
+
+.ability-text {
+    font-size: 11px;
+    color: #111;
+    position: absolute;
+    top: 20px;
+    left: 0;
+    line-height: 1.3;
+}
+
+
+.attack-box {
+    position: absolute;
+    top: 325px;
+    left: 16px;
+    right: 16px;
+    height: 80px;
+    border-top: 1px solid rgba(0,0,0,0.1);
+    padding-top: 6px;
+}
+
+.attack-energy {
+    font-size: 14px;
+    position: absolute;
+    left: 0;
+    top: 6px;
+    letter-spacing: 2px;
+}
+
+.attack-name {
+    font-size: 16px;
+    font-weight: bold;
+    color: #000;
+    position: absolute;
+    left: 65px;
+    top: 6px;
+}
+
+.attack-damage {
+    font-size: 16px;
+    font-weight: bold;
+    color: #000;
+    position: absolute;
+    right: 0;
+    top: 6px;
+}
+
+.attack-text {
+    font-size: 11px;
+    color: #111;
+    position: absolute;
+    top: 28px;
+    left: 0;
+    line-height: 1.3;
+}
+
+
+.card-footer {
+    position: absolute;
+    bottom: 12px;
+    left: 14px;
+    right: 14px;
+    height: 25px;
+    border-top: 2px solid #555;
+    padding-top: 4px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.stat-item {
+    font-size: 10px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #222;
+}
